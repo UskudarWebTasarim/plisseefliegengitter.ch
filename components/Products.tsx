@@ -84,12 +84,12 @@ export default function Products() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-secondary mb-4">
-            {language === 'de' ? 'Unsere Produkte' : 'Ürünlerimiz'}
+            {language === 'de' ? 'Plissee Fliegengitter Schweiz - Unsere Produkte' : 'İsviçre Plise Sineklik - Ürünlerimiz'}
           </h2>
           <p className="text-xl text-secondary/80 max-w-2xl mx-auto">
             {language === 'de' 
-              ? 'Hochwertige Lösungen für jeden Bedarf' 
-              : 'Her ihtiyaç için yüksek kaliteli çözümler'}
+              ? 'Hochwertige Insektenschutzlösungen für die Schweiz' 
+              : 'İsviçre için yüksek kaliteli böcek koruma çözümleri'}
           </p>
         </div>
 
@@ -99,7 +99,11 @@ export default function Products() {
               key={index}
               className="group bg-light rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2"
             >
-              <div className="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary/30 transition-colors">
+              <div 
+                className="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary/30 transition-colors"
+                role="img"
+                aria-label={language === 'de' ? `Produkt Icon: ${product.name}` : `Ürün İkonu: ${product.name}`}
+              >
                 {product.icon}
               </div>
               

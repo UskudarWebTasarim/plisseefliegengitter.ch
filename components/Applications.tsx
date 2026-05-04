@@ -6,7 +6,7 @@ export default function Applications() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'Anwendungsbeispiele',
+    title: 'Plissee Fliegengitter Schweiz - Anwendungsbeispiele',
     subtitle: 'Vielseitige Einsatzmöglichkeiten',
     categories: [
       {
@@ -55,7 +55,7 @@ export default function Applications() {
       'Professionelle Montage'
     ]
   } : {
-    title: 'Uygulama Örnekleri',
+    title: 'İsviçre Plise Sineklik - Uygulama Örnekleri',
     subtitle: 'Çeşitli kullanım alanları',
     categories: [
       {

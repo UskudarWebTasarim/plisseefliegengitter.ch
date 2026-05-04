@@ -8,7 +8,7 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const content = language === 'de' ? {
-    title: 'Häufige Fragen',
+    title: 'Plissee Fliegengitter Schweiz - Häufige Fragen',
     subtitle: 'Alles was Sie wissen müssen',
     faqs: [
       {
@@ -46,7 +46,7 @@ export default function FAQ() {
       ]
     }
   } : {
-    title: 'Sıkça Sorulan Sorular',
+    title: 'İsviçre Plise Sineklik - Sıkça Sorulan Sorular',
     subtitle: 'Bilmeniz gereken her şey',
     faqs: [
       {

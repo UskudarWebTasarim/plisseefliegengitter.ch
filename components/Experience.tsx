@@ -6,7 +6,7 @@ export default function Experience() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'Unsere Erfahrung',
+    title: 'Plissee Fliegengitter Schweiz - Unsere Erfahrung',
     subtitle: 'Jahre der Expertise im Insektenschutz',
     milestones: [
       { year: '2010', title: 'Gründung', desc: 'Start der Produktion in der Türkei mit einem kleinen Team und einer Vision, hochwertige Insektenschutzsysteme für den europäischen Markt zu entwickeln. Die ersten Jahre waren der Aufbau von Fertigungsprozessen, die Entwicklung von Qualitätsstandards und der Aufbau von Partnerschaften mit lokalen Lieferanten gewidmet.' },
@@ -45,7 +45,7 @@ export default function Experience() {
       }
     ]
   } : {
-    title: 'Deneyimimiz',
+    title: 'İsviçre Plise Sineklik - Deneyimimiz',
     subtitle: 'Böcek koruma alanında yılların uzmanlığı',
     milestones: [
       { year: '2010', title: 'Kuruluş', desc: 'Türkiye\'de üretimin başlaması küçük bir ekiple ve Avrupa pazarı için yüksek kaliteli böcek koruma sistemleri geliştirme vizyonu ile. İlk yıllar üretim süreçlerinin oluşturulması, kalite standartlarının geliştirilmesi ve yerel tedarikçilerle ortaklıkların kurulmasına adandı.' },

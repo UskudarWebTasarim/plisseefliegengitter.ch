@@ -6,7 +6,7 @@ export default function BrandValue() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'Warum Wir?',
+    title: 'Plissee Fliegengitter Schweiz - Warum Wir?',
     subtitle: 'Exzellenz in jedem Detail',
     intro: [
       'Unsere <strong>Plissee Fliegengitter</strong> verkörpern höchste Qualität und Präzision. Jedes einzelne Produkt wird in unserer modernen Fertigungsanlage in der Türkei nach strengen europäischen Qualitätsstandards hergestellt. Wir verwenden nur hochwertigste Materialien wie langlebige Fibergewebe, korrosionsbeständige Aluminiumrahmen und verschleißfreie Edelstahlbeschläge. Jedes Produkt durchläuft mehrere Qualitätskontrollen, bevor es unsere Anlage verlässt, um sicherzustellen, dass es unseren hohen Anforderungen entspricht.',
@@ -36,7 +36,7 @@ export default function BrandValue() {
       { value: '100%', label: 'Zufriedenheit' }
     ]
   } : {
-    title: 'Neden Biz?',
+    title: 'İsviçre Plise Sineklik - Neden Biz?',
     subtitle: 'Her detayda mükemmellik',
     intro: [
       '<strong>Plise Sineklik</strong> ürünlerimiz en yüksek kalite ve hassasiyeti temsil eder. Her ürün, Türkiye\'deki modern üretim tesisimizde sıkı Avrupa kalite standartlarına göre üretilir. Sadece uzun ömürlü fiberglas kumaşlar, korozyona dayanıklı alüminyum çerçeveler ve aşınmaya dayanıklı paslanmaz çelik aksamlar gibi en kaliteli malzemeleri kullanırız. Her ürün tesisimizden çıkmadan önce birden fazla kalite kontrolünden geçer, böylece yüksek standartlarımıza uygun olduğundan emin oluruz.',

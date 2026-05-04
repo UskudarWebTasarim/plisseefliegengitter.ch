@@ -6,7 +6,7 @@ export default function CTA() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'Bereit für Premium Insektenschutz?',
+    title: 'Plissee Fliegengitter Schweiz - Bereit für Premium Insektenschutz?',
     subtitle: 'Kontaktieren Sie uns jetzt für eine kostenlose Beratung und entdecken Sie, wie wir Ihr Zuhause oder Ihr Geschäft vor Insekten schützen können. Unsere erfahrenen Berater stehen Ihnen zur Verfügung, um Ihre spezifischen Anforderungen zu verstehen und Ihnen die perfekte Lösung für Ihre Situation zu empfehlen. Wir bieten kostenlose Beratung vor Ort oder per Videoanruf an, ganz nach Ihren Wünschen und Zeitplan.',
     benefits: [
       'Kostenlose Beratung vor Ort oder per Videoanruf mit unseren erfahrenen Spezialisten',
@@ -18,7 +18,7 @@ export default function CTA() {
     ],
     cta: 'Kostenlose Beratung anfordern'
   } : {
-    title: 'Premium Böcek Korumaya Hazır mısınız?',
+    title: 'İsviçre Plise Sineklik - Premium Böcek Korumaya Hazır mısınız?',
     subtitle: 'Hemen iletişime geçin ücretsiz danışmanlık için ve evinizi veya iş yerinizi böceklerden nasıl koruyabileceğimizi keşfedin. Deneyimli danışmanlarımız özel gereksinimlerinizi anlamak ve durumunuz için mükemmel çözümü önermek için hizmetinizdedir. İsteklerinize ve zaman planınıza göre yerinde veya video görüşme ile ücretsiz danışmanlık sunuyoruz.',
     benefits: [
       'Deneyimli uzmanlarımızla yerinde veya video görüşme ile ücretsiz danışmanlık',

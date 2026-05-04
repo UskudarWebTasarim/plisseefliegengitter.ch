@@ -6,7 +6,7 @@ export default function Quality() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'Produktqualität',
+    title: 'Plissee Fliegengitter Schweiz - Produktqualität',
     subtitle: 'Nur das Beste',
     materials: [
       {
@@ -46,7 +46,7 @@ export default function Quality() {
       'EU-Normen'
     ]
   } : {
-    title: 'Ürün Kalitesi',
+    title: 'İsviçre Plise Sineklik - Ürün Kalitesi',
     subtitle: 'Sadece en iyi',
     materials: [
       {

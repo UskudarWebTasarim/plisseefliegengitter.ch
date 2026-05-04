@@ -13,11 +13,11 @@ export default function Hero() {
             <h1 className="text-5xl lg:text-6xl font-bold text-secondary leading-tight">
               {language === 'de' ? (
                 <>
-                  <span className="text-primary">Plissee Fliegengitter</span> für Ihre Fenster
+                  <span className="text-primary">Plissee Fliegengitter</span> Schweiz - Insektenschutz
                 </>
               ) : (
                 <>
-                  Pencereleriniz İçin <span className="text-primary">Plise Sineklik</span>
+                  <span className="text-primary">İsviçre Plise Sineklik</span> - Böcek Koruması
                 </>
               )}
             </h1>

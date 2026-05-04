@@ -6,7 +6,7 @@ export default function Market() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'Unser Markt',
+    title: 'Plissee Fliegengitter Schweiz - Unser Markt',
     subtitle: 'Schweiz und ganz Europa',
     countries: [
       { flag: '🇨🇭', name: 'Schweiz', cities: ['Zürich', 'Basel', 'Genf', 'Bern', 'Lausanne'] },
@@ -36,7 +36,7 @@ export default function Market() {
       'Einfache Rückgabe'
     ]
   } : {
-    title: 'Pazarımız',
+    title: 'İsviçre Plise Sineklik - Pazarımız',
     subtitle: 'İsviçre ve tüm Avrupa',
     countries: [
       { flag: '🇨🇭', name: 'İsviçre', cities: ['Zürih', 'Basel', 'Cenevre', 'Bern', 'Lozan'] },

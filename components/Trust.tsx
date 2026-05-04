@@ -6,7 +6,7 @@ export default function Trust() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'Warum Vertrauen?',
+    title: 'Plissee Fliegengitter Schweiz - Warum Vertrauen?',
     subtitle: 'Garantierte Qualität',
     certifications: [
       { name: 'CE-Zertifizierung', desc: 'Europäische Normen erfüllt' },
@@ -40,7 +40,7 @@ export default function Trust() {
       '24/7 Support'
     ]
   } : {
-    title: 'Neden Güvenin?',
+    title: 'İsviçre Plise Sineklik - Neden Güvenin?',
     subtitle: 'Garantili kalite',
     certifications: [
       { name: 'CE Sertifikası', desc: 'Avrupa normlarına uygun' },

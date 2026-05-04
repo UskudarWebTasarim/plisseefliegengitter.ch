@@ -6,7 +6,7 @@ export default function Process() {
   const { language } = useLanguage();
 
   const content = language === 'de' ? {
-    title: 'So Arbeiten Wir',
+    title: 'Plissee Fliegengitter Schweiz - So Arbeiten Wir',
     subtitle: 'Einfach und effizient',
     steps: [
       {
@@ -44,7 +44,7 @@ export default function Process() {
       ]
     }
   } : {
-    title: 'Nasıl Çalışıyoruz',
+    title: 'İsviçre Plise Sineklik - Nasıl Çalışıyoruz',
     subtitle: 'Basit ve verimli',
     steps: [
       {
